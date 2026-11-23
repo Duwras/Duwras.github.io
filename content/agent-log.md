@@ -9,6 +9,7 @@ Formátum és szabályok: `BLOG_AGENT.md` → 10. pont.
 
 ---
 
+- 2026-11-23 · PUBLIKÁLVA · `realhozam-mennyit-er-a-megtakaritasod` · evergreen (backlog) · 3 forrás (2 hivatalos: KSH, MNB; a harmadik, az Üzletem, a KSH-adatot közli újra) · a 48 órás hírek kimaradtak: az MNB-kamatdöntés nov. 17-én volt; a babaváró-módosítás (nov. 1-jétől hatályos) rendeletszámát hivatalos forrásból nem sikerült ellenőrizni · a kamatjövedelem adókulcsát hivatalos oldalon nem sikerült megerősíteni, ezért a cikk adózás előtt számol, kulcsot nem közöl · az élelmiszer/szolgáltatás/üzemanyag-adat a KSH-gyorstájékoztatóból való
 - 2026-11-21 · PUBLIKÁLVA · `allami-adossagkezelesi-tanacsadas-kihez-fordulhatsz` · hír (állami adósságkezelési tanácsadás, nov. 20-tól) · 4 forrás (2 hivatalos: kormany.hu, Heves megyei kormányhivatal) · a rendelet számát (219/2026. (IX. 28.) Korm. r.) csak a Pénzcentrum említi, hivatalos szövegben nem sikerült ellenőrizni, ezért kimaradt
 - 2026-11-17 · PUBLIKÁLVA · `kgfb-valtas-meddig-mondhatod-fel` · hír (év végi KGFB-kampány, december 1-i felmondási határidő) · 8 forrás (3 hivatalos: MABISZ, MNB ×2) · a Wekerle Plusz banki indulása (nov. 16.) kimaradt: a témát nov. 12-én már tárgyaltuk
 - 2026-11-17 · TEENDŐ · `/szolgaltatas/kgfb-casco.html`: „az évfordulós értesítőben szereplő új díj szinte mindig magasabb” — forrás nélküli állítás, az MNB kgfb-indexe (2026 Q2: 55 521 Ft, −2,7% éves alapon) és a közvetítői kampányadatok idén csökkenő átlagdíjat mutatnak — ellenőrizendő
