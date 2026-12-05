@@ -34,7 +34,7 @@ háztartási költségvetés és vésztartalék.
 - [ ] **Személyi kölcsön, folyószámlahitel, hitelkártya: melyik mennyibe kerül?** — Hitel és lakás · THM-ek összevetése, mikor melyik való · belső link: `/szolgaltatas/szemelyi-kolcson.html`
 - [ ] **Állampapírok közérthetően: fix, inflációkövető, rövid — mikor melyik?** — Megtakarítás és nyugdíj · kamatozás, visszaváltás, adózás (forrás: Államkincstár, ÁKK) · belső link: `/szolgaltatas/szabad-felhasznalasu-megtakaritas.html`
 - [x] ~~Reálhozam: mennyit ér a megtakarításod az infláció után?~~ → 2026-11-23, realhozam-mennyit-er-a-megtakaritasod
-- [ ] **Mit jelent a jegybanki alapkamat a hiteledre és a betétedre?** — Gazdaság és kamatok · hogyan gyűrűzik át, mi fix és mi változó · belső link: `/szolgaltatas/piaci-hitelek.html`
+- [x] ~~Mit jelent a jegybanki alapkamat a hiteledre és a betétedre?~~ → 2026-12-05, jegybanki-alapkamat-hitel-es-betet
 - [ ] **Babakötvény és gyerekmegtakarítás: mit ad az állam, és mit tehetsz mellé?** — Megtakarítás és nyugdíj · Start-számla, állami támogatás, kiegészítő megtakarítás · belső link: `/szolgaltatas/gyerek-megtakaritas.html`
 - [ ] **Meddig védett a pénzed? OBA és BEVA egyszerűen** — Megtakarítás és nyugdíj · értékhatárok, mire nem vonatkozik · belső link: `/penzugyi-tervezes/`
 - [ ] **Ha hónapokig nem tudsz dolgozni: táppénz, tartalék, balesetbiztosítás** — Biztosítás · mennyi a táppénz, mekkora a jövedelemkiesés · belső link: `/szolgaltatas/baleset-biztositas.html`
