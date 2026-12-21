@@ -24,7 +24,7 @@ háztartási költségvetés és vésztartalék.
 - [x] ~~20% adójóváírás: így kerül vissza a pénz a bevallás után~~ → 2026-11-15, adojovairas-nyugdijra-hogyan-kapod-vissza
 - [x] ~~Egészségpénztár: mire költhető, és mennyi jár vissza?~~ → 2026-11-29, egeszsegpenztar-mire-koltheted-mennyi-jar-vissza
 - [x] ~~KGFB-váltás lépésről lépésre: határidők, felmondás, buktatók~~ → 2026-11-17, kgfb-valtas-meddig-mondhatod-fel
-- [ ] **Casco önrész: hogyan válassz, és mikor éri meg egyáltalán?** — Biztosítás · önrész és díj összefüggése, mit nem térít · belső link: `/szolgaltatas/kgfb-casco.html`
+- [x] ~~Casco önrész: hogyan válassz, és mikor éri meg egyáltalán?~~ → 2026-12-21, casco-onresz-magasabb-eri-meg
 - [ ] **Alulbiztosított lakás: miért fizethet kevesebbet a biztosító?** — Biztosítás · biztosítási összeg, újjáépítési érték, éves felülvizsgálat · belső link: `/penzugyi-tervezes/`
 - [ ] **Életbiztosítás lakáshitel mellé: mekkora összeg az észszerű?** — Biztosítás · hiteltartozás, eltartottak, futamidő · belső link: `/szolgaltatas/elet-biztositas.html`
 - [ ] **THM, kamat, kamatperiódus: hogyan olvass el egy hitelajánlatot?** — Hitel és lakás · mi van a THM-ben és mi nincs · belső link: `/szolgaltatas/piaci-hitelek.html`
